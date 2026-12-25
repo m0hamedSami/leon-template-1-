@@ -221,11 +221,11 @@ ul {
   font-size: clamp(25px, 3.2vw, 33px);
 }
 .service-title {
-  font-size: clamp(20px, 2vw, 24px);
+  font-size: clamp(18px, 2vw, 22px);
   margin-bottom: 15px;
 }
 .service-description {
-  font-size: clamp(14px, 2vw, 17px);
+  font-size: clamp(14px, 2vw, 16px);
   color: var(--title-color);
   max-width: 420px;
   margin-inline: auto;
